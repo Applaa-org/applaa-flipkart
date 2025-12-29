@@ -10,7 +10,7 @@ export default function Header() {
         {/* Top bar */}
         <div className="flex items-center justify-between py-3 border-b border-blue-500">
           <Link to="/" className="flex items-center space-x-2">
-            <div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
+            <div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center shadow-md">
               <span className="text-blue-600 font-bold text-xl">F</span>
             </div>
             <div>
@@ -26,31 +26,28 @@ export default function Header() {
               <Input
                 type="text"
                 placeholder="Search for products, brands and more"
-                className="w-full pl-10 bg-white"
+                className="w-full pl-10 bg-white border-0 focus-visible:ring-0"
               />
             </div>
           </div>
 
           {/* Right actions */}
           <div className="flex items-center space-x-6">
+            <Button variant="ghost" className="text-white hover:bg-blue-700">
+              <User className="w-5 h-5 mr-2" />
+              Login
+            </Button>
             <Link to="/cart">
               <Button variant="ghost" className="text-white hover:bg-blue-700 relative">
                 <ShoppingCart className="w-5 h-5 mr-2" />
                 Cart
-                <span className="absolute -top-1 -right-1 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">
+                <span className="absolute -top-1 -right-1 bg-orange-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center font-semibold">
                   0
                 </span>
               </Button>
             </Link>
-            <Link to="/wishlist">
-              <Button variant="ghost" className="text-white hover:bg-blue-700">
-                <Heart className="w-5 h-5 mr-2" />
-                Wishlist
-              </Button>
-            </Link>
-            <Button variant="ghost" className="text-white hover:bg-blue-700">
-              <User className="w-5 h-5 mr-2" />
-              Login
+            <Button variant="ghost" className="text-white hover:bg-blue-700 bg-white/10">
+              Become a Seller
             </Button>
           </div>
         </div>
